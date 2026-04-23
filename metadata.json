@@ -1,0 +1,6 @@
+{
+    "name": "Aura Weather",
+    "description": "A modern, minimalist real-time weather application.",
+    "requestFramePermissions": ["geolocation"],
+    "majorCapabilities": []
+  }
